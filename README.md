@@ -1,4 +1,5 @@
 # Git Handbook Practice
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24728466.svg)](https://doi.org/10.5281/zenodo.24728466)
 
 A practical learning repository documenting Git and GitHub workflows, version control fundamentals, collaborative development, and professional documentation practices.
 
