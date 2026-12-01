@@ -127,4 +127,11 @@ These resources provide the theoretical and practical foundation for the exercis
 
 ## License
 
-No license file has currently been added to this repository. Reuse and redistribution permissions should not be assumed without an explicit license.
+Unless otherwise noted, the original documentation
+and artwork in this repository are © 2026 Mohammed Fassih
+and are licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
+
+This license applies to original materials created
+for this repository. Third-party materials remain
+subject to their respective licenses and terms.
