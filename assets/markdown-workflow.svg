@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1080" height="340" viewBox="0 0 1080 340">
+
+  <rect width="1080" height="340" fill="#ffffff"/>
+
+  <rect x="35" y="85" width="290" height="155" rx="12"
+        fill="#f5f4ed" stroke="#77745a" stroke-width="2"/>
+
+  <rect x="395" y="85" width="290" height="155" rx="12"
+        fill="#f5f4ed" stroke="#77745a" stroke-width="2"/>
+
+  <rect x="755" y="85" width="290" height="155" rx="12"
+        fill="#f5f4ed" stroke="#77745a" stroke-width="2"/>
+
+  <g fill="#292929" font-family="Arial, sans-serif"
+     text-anchor="middle">
+
+    <text x="180" y="135" font-size="23" font-weight="bold">
+      Markdown Source
+    </text>
+    <text x="180" y="175" font-size="15">
+      Headings, lists and links
+    </text>
+    <text x="180" y="200" font-size="15">
+      Code and images
+    </text>
+
+    <text x="540" y="135" font-size="23" font-weight="bold">
+      GitHub Renderer
+    </text>
+    <text x="540" y="175" font-size="15">
+      Markdown parsing
+    </text>
+    <text x="540" y="200" font-size="15">
+      GFM extensions
+    </text>
+
+    <text x="900" y="135" font-size="23" font-weight="bold">
+      Rendered Output
+    </text>
+    <text x="900" y="175" font-size="15">
+      Readable documentation
+    </text>
+    <text x="900" y="200" font-size="15">
+      Interactive references
+    </text>
+  </g>
+
+  <g stroke="#77745a" stroke-width="3"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 162 H380 M368 150 L380 162 L368 174"/>
+    <path d="M690 162 H740 M728 150 L740 162 L728 174"/>
+  </g>
+
+  <text x="540" y="295" font-family="Arial, sans-serif"
+        font-size="16" fill="#686451" text-anchor="middle">
+    From plain text to structured collaborative documentation
+  </text>
+</svg>
